@@ -1,6 +1,6 @@
 # #ヒメ祭2 -2024夏-
 
-![](img/hime.png)
+![](img/himesai2_2024_summer_poster.jpg)
 
 2024/09/14（土） - 2024/09/16（月祝）
 
